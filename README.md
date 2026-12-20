@@ -33,11 +33,10 @@
 | | model | what it does | status |
 |:-:|---|---|---|
 | 🟢 | **gamelines** | builds its own fair spread and total for every game and flags where the market is off | `live` |
-| 🟡 | **tennis** | prices tennis matches and paper-trades when the market gets it wrong | `paper` |
-| 🟡 | **longterm** | scores stocks 1–10 on quality, growth, health, value and news, and runs a rules-only paper portfolio | `paper` |
+| ⏸️ | **tennis** | prices tennis matches and paper-trades when the market gets it wrong | `paused` |
 | ⚪ | **move-estimator** | watches a walkthrough video of a home, lists every item, and quotes the move | `building` |
 
-<sub>🟢 live &nbsp;·&nbsp; 🟡 paper-trading (fake money, real results) &nbsp;·&nbsp; ⚪ building</sub>
+<sub>🟢 live &nbsp;·&nbsp; ⏸️ paused &nbsp;·&nbsp; ⚪ building</sub>
 
 ## `$ cat stack.txt`
 

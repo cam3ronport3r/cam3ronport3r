@@ -21,8 +21,7 @@ LINES = [
     ("out", [("vigless/", GREEN, True), ("   gamelines/", GREEN, True), ("   whop-webhook/", GREEN, True),
              ("   manager/", GREEN, True)]),
     ("cmd", "ls ~/models"),
-    ("out", [("gamelines/", GOLD, True), ("   tennis/", GOLD, True), ("   longterm/", GOLD, True),
-             ("   move-estimator/", GOLD, True)]),
+    ("out", [("gamelines/", GOLD, True), ("   tennis/", GOLD, True), ("   move-estimator/", GOLD, True)]),
     ("cursor", None),
 ]
 
