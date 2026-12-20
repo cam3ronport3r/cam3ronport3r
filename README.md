@@ -23,9 +23,8 @@
 |:-:|---|---|---|
 | 🟢 | **vigless** | finds +EV player props, posts them to Discord, and grades every pick overnight | `live` |
 | 🟢 | **gamelines** | posts the day's game-line picks to Discord, straight from the model | `live` |
-| 🟢 | **tiktok-autoposter** | turns each day's picks into TikTok slides and captions, start to finish | `running` |
 | 🟢 | **whop-webhook** | buy on Whop and you get the Premium role on Discord; leave and it's removed | `live` |
-| 🟢 | **thecore** | mission control: watches every bot, restarts stuck jobs, writes a daily log, backs it all up | `24/7` |
+| 🟢 | **manager** | backstage: restarts stuck jobs, keeps a daily log in Obsidian, backs everything up every morning | `24/7` |
 
 ## `$ ls ~/models`
 

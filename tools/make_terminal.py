@@ -7,7 +7,7 @@ W, CH, LH, X0, Y0 = 880, 9.0, 27, 26, 74
 GREEN, GOLD, INK, WHITE, GREY = "#00C896", "#D4AF37", "#0A0A0A", "#EDEDED", "#9A9A9A"
 FONT = "ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
 TYPE = 0.075      # seconds per typed character
-PROMPT = [("cam3ronport3r@thecore", GREEN), (":", WHITE), ("~", GOLD), ("$ ", WHITE)]
+PROMPT = [("cam3ronport3r@manager", GREEN), (":", WHITE), ("~", GOLD), ("$ ", WHITE)]
 PLEN = sum(len(t) for t, _ in PROMPT)
 
 # (kind, parts) where parts = [(text, colour, bold)]
@@ -18,8 +18,8 @@ LINES = [
     ("cmd", "cat motto.txt"),
     ("out", [("process over ", WHITE, True), ("picks.", GREEN, True)]),
     ("cmd", "ls ~/bots"),
-    ("out", [("vigless/", GREEN, True), ("   gamelines/", GREEN, True), ("   tiktok-autoposter/", GREEN, True),
-             ("   whop-webhook/", GREEN, True), ("   thecore/", GREEN, True)]),
+    ("out", [("vigless/", GREEN, True), ("   gamelines/", GREEN, True), ("   whop-webhook/", GREEN, True),
+             ("   manager/", GREEN, True)]),
     ("cmd", "ls ~/models"),
     ("out", [("gamelines/", GOLD, True), ("   tennis/", GOLD, True), ("   longterm/", GOLD, True),
              ("   move-estimator/", GOLD, True)]),
@@ -35,7 +35,7 @@ out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
        '<circle cx="22" cy="17.5" r="6" fill="#FF5F57"/><circle cx="42" cy="17.5" r="6" fill="#FEBC2E"/>'
        '<circle cx="62" cy="17.5" r="6" fill="#28C840"/>',
        f'<text x="{W/2}" y="22" text-anchor="middle" font-family="{FONT}" font-size="13" fill="#7A7A7A">'
-       f'cam3ronport3r@thecore: ~</text>']
+       f'cam3ronport3r@manager: ~</text>']
 
 
 def text(x, y, parts, n, extra=""):
